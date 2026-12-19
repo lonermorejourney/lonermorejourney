@@ -1,5 +1,83 @@
 [
   {
+    "id": "solo-esta-lejos-a-donde-no-queremos-ir",
+    "slug": "solo-esta-lejos-a-donde-no-queremos-ir",
+    "tipo": "album",
+    "nombre": "SOLO ESTÁ LEJOS A DONDE NO QUEREMOS IR",
+    "titulo": "SOLO ESTÁ LEJOS A DONDE NO QUEREMOS IR",
+    "publicado": false,
+    "anioDerechos": "2026",
+    "colorManual": "#9f702d",
+    "poemas": [
+      {
+        "originalTitle": "DÍA DUERMEVELA",
+        "titulo": "DÍA DUERMEVELA",
+        "oculto": false
+      },
+      {
+        "originalTitle": "EL CAMINO DEL FIN",
+        "titulo": "EL CAMINO DEL FIN",
+        "texto": "Asi no hay quien<div>muera en paz.</div>",
+        "oculto": false
+      },
+      {
+        "originalTitle": "MANADERO DE INSIDIAS",
+        "titulo": "MANADERO DE INSIDIAS",
+        "oculto": false
+      },
+      {
+        "originalTitle": "ÁRBOL DESDECORADO",
+        "titulo": "ÁRBOL DESDECORADO",
+        "texto": "SDSDSDSDSDSDS",
+        "oculto": false
+      },
+      {
+        "originalTitle": "LA METAFORA\nDEL BENEVOLENTE",
+        "titulo": "LA METAFORA\nDEL BENEVOLENTE",
+        "texto": "SDADADADASDASDASDASDsdsd",
+        "oculto": false
+      },
+      {
+        "originalTitle": "LA FURIA DE ENCONTRARTE\n(Feat. Huracán)",
+        "titulo": "LA FURIA DE ENCONTRARTE\n(Feat. Huracán)",
+        "texto": "sdsdsdsdsdsdsdsdsdsdsds",
+        "oculto": false
+      },
+      {
+        "originalTitle": "ALCOHOL E ISMO",
+        "titulo": "ALCOHOL E ISMO",
+        "texto": "SDSDSDSDWADWDW",
+        "oculto": false
+      },
+      {
+        "originalTitle": "FUGA EN EL ESCENARIO",
+        "titulo": "FUGA EN EL ESCENARIO",
+        "oculto": false
+      },
+      {
+        "originalTitle": "LA METAFORA DEL BENEVOLENTE",
+        "titulo": "LA METAFORA DEL BENEVOLENTE",
+        "oculto": false
+      },
+      {
+        "originalTitle": "UNA MELODÍA FELIZ",
+        "titulo": "UNA MELODÍA FELIZ",
+        "oculto": false
+      },
+      {
+        "originalTitle": "ORFEBRE DE LA INTENCIÓN",
+        "titulo": "ORFEBRE DE LA INTENCIÓN",
+        "oculto": false
+      }
+    ],
+    "portada": "portadas/portada_1797719054666_5852528849822880042.jpg",
+    "fecha": {
+      "dia": "1",
+      "mes": "3",
+      "año": "2026"
+    }
+  },
+  {
     "id": "carta-a-mi-persona",
     "slug": "carta-a-mi-persona",
     "tipo": "individual",
@@ -533,74 +611,6 @@
       "dia": "29",
       "mes": "5",
       "año": "2025"
-    }
-  },
-  {
-    "id": "solo-esta-lejos-a-donde-no-queremos-ir",
-    "slug": "solo-esta-lejos-a-donde-no-queremos-ir",
-    "tipo": "album",
-    "nombre": "SOLO ESTÁ LEJOS A DONDE\nNO QUEREMOS IR",
-    "titulo": "SOLO ESTÁ LEJOS A DONDE\nNO QUEREMOS IR",
-    "publicado": true,
-    "anioDerechos": "2026",
-    "colorManual": false,
-    "poemas": [
-      {
-        "originalTitle": "ENTELEQUIAS",
-        "titulo": "ENTELEQUIAS",
-        "oculto": false
-      },
-      {
-        "originalTitle": "ÁRBOL DESDECORADO",
-        "titulo": "ÁRBOL DESDECORADO",
-        "texto": "SDSDSDSDSDSDS",
-        "oculto": false
-      },
-      {
-        "originalTitle": "LA METAFORA\nDEL BENEVOLENTE",
-        "titulo": "LA METAFORA\nDEL BENEVOLENTE",
-        "texto": "SDADADADASDASDASDASDsdsd",
-        "oculto": false
-      },
-      {
-        "originalTitle": "EL VIAJERO ARTÍLOCUO (Feat. Huracán)",
-        "titulo": "EL VIAJERO ARTÍLOCUO (Feat. Huracán)",
-        "texto": "sdsdsdsdsdsdsdSDSDS",
-        "oculto": false
-      },
-      {
-        "originalTitle": "LA FURIA DE ENCONTRARTE\n(Feat. Huracán)",
-        "titulo": "LA FURIA DE ENCONTRARTE\n(Feat. Huracán)",
-        "texto": "sdsdsdsdsdsdsdsdsdsdsds",
-        "oculto": false
-      },
-      {
-        "originalTitle": "ALCOHOL E ISMO",
-        "titulo": "ALCOHOL E ISMO",
-        "texto": "SDSDSDSDWADWDW",
-        "oculto": false
-      },
-      {
-        "originalTitle": "FUGA EN EL ESCENARIO",
-        "titulo": "FUGA EN EL ESCENARIO",
-        "oculto": false
-      },
-      {
-        "originalTitle": "LA METAFORA DEL BENEVOLENTE",
-        "titulo": "LA METAFORA DEL BENEVOLENTE",
-        "oculto": false
-      },
-      {
-        "originalTitle": "UNA MELODÍA FELIZ",
-        "titulo": "UNA MELODÍA FELIZ",
-        "oculto": false
-      }
-    ],
-    "portada": "portadas/portada_1790026325527_RENDER_ESCENARIO_2.png",
-    "fecha": {
-      "dia": "5",
-      "mes": "12",
-      "año": "2026"
     }
   },
   {
